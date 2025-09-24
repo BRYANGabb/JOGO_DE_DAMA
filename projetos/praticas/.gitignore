@@ -1,4 +1,0 @@
-a.exe
-# Ignorar tudo dentro de .vscode, exceto settings.json
-.vscode/*
-!.vscode/settings.json
