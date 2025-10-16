@@ -1,7 +1,7 @@
 # ♟️ Jogo de Damas em C
 
 Projeto em **C** que implementa um jogo de **Damas** jogável no terminal.  
-Permite jogar entre dois jogadores humanos, com regras básicas de movimentos, capturas e promoções para Dama.
+Permite jogar entre dois jogadores, com regras básicas de movimentos, capturas e promoções para Dama.
 
 ---
 
